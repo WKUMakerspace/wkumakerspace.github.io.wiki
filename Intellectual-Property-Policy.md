@@ -1,5 +1,3 @@
-# Intellectual Property Policy
-
 The WKU Makerspace is a campus-wide innovation space within which WKU faculty, staff, and students
 are encouraged to collaborate, learn, and explore. Use of the WKU Makerspace does not create any
 intellectual property (“IP”) obligations for the user; no new obligations are added by use of the WKU
